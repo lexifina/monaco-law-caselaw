@@ -9,4 +9,4 @@ la décision (12 h, heure de Monaco ; avant 1970, le 1er janvier 1970, le jour r
 Les affaires protégées sont exclues : le juge tutélaire, et toute décision dont l'intitulé, le résumé, la matière ou
 les thématiques concernent le droit de la famille, les enfants ou les mineurs, ou les infractions sexuelles.
 
-Dépôt privé.
+
